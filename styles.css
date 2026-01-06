@@ -1,0 +1,31 @@
+/* css for register page */
+*{
+    margin: 0;
+    padding: 0;
+}
+.register{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    margin-top: 200px;
+}
+
+.register input {
+    padding: 15px;
+    margin: 5px;
+    width : 100%;
+    border: none;
+    border-bottom: 2px solid blue;
+
+}
+
+.register button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px ;
+    cursor: pointer;
+    padding: 15px;
+}
